@@ -1,0 +1,24 @@
+{
+  "source_rows": 1338,
+  "modeling_rows": 1337,
+  "duplicate_rows_removed": 1,
+  "source_columns": 7,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "threshold_usd_exclusive": 20000.0,
+  "high_cost_count": 273,
+  "low_cost_count": 1064,
+  "high_cost_rate": 0.20418848167539266,
+  "train_rows_original": 935,
+  "test_rows_original": 402,
+  "random_seed": 42,
+  "smotenc_correct_rule": "Only the training partition is resampled; holdout remains untouched.",
+  "leakage_warning": "Invalid demo uses all records, including held-out test records, for preprocessing and SMOTENC before fitting. Its scores are contaminated and must not be reported as valid model performance.",
+  "best_valid_by_f1": {
+    "model": "Random Forest",
+    "approach": "No SMOTE baseline",
+    "f1_high_cost": 0.8993288590604027,
+    "recall_high_cost": 0.8170731707317073,
+    "roc_auc": 0.893483231707317
+  }
+}
